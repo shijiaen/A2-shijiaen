@@ -1,0 +1,7 @@
+# Compiled output
+out/
+*.class
+
+# Files produced by the Part 7 demonstration
+park_backup.txt
+park_backup_corrupted.txt
